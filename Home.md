@@ -1,4 +1,4 @@
-<h1 align="center">압정(Apjung, 압도적 정품) - 정품 쇼핑몰 큐레이션 서비스</h1>
+<h1 align="center">압정(APJUNG) - 정품 쇼핑몰 큐레이션 서비스</h1>
 <p align="center">정품만 파는 쇼핑몰에서 쇼핑하세요!</p>
 
 <h3 align="center">진행 상황</h2>
