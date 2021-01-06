@@ -9,8 +9,8 @@
   <a href="https://github.com/cocoding-ss/apjung-backend/pulls?q=is%3Apr+is%3Aclosed"><img src="https://img.shields.io/github/issues-pr-closed-raw/cocoding-ss/apjung-backend?style=flat-square&color=red" /></a>
 </p>
 
-
-
+<br>
+<br>
 
 <h3 align="center">🛠 기술스택 🛠</h2>
 <p align="center">
@@ -22,4 +22,9 @@
   <a><img src="https://img.shields.io/badge/RestDocs-3D931F?style=flat-square&logo=Spring&logoColor=white"/></a>
   <a><img src="https://img.shields.io/badge/JUnit5-3D931F?style=flat-square&logo=Spring&logoColor=white"/></a>
   <a><img src="https://img.shields.io/badge/Jacoco-3D931F?style=flat-square&logo=Spring&logoColor=white"/></a>
+</p>
+<p align="center">
+  <a><img src="https://img.shields.io/badge/Gradle-6.6-02303A?style=flat-square&logo=gradle&logoColor=white"/></a>
+  <a><img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/></a>&nbsp 
+  <a><img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=Redis&logoColor=white"/></a>&nbsp 
 </p>
