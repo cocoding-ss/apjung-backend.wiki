@@ -58,7 +58,7 @@
       </a>
     </td>
     <td align="center">
-      <a href="https://github.com/labyu">
+      <a href="https://github.com/YoungWukJeon">
         <img width="80" src="https://avatars1.githubusercontent.com/u/20215884?s=460&u=78ffd65bb34f3e7914b45eff5867cc10b80fa285&v=4"/> <br>
         GitHub
       </a>
