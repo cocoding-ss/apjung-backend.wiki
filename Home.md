@@ -21,5 +21,3 @@
   <a><img src="https://img.shields.io/badge/JUnit5-3D931F?style=flat-square&logo=Spring&logoColor=white"/></a>
   <a><img src="https://img.shields.io/badge/Jacoco-3D931F?style=flat-square&logo=Spring&logoColor=white"/></a>
 </p>
-
-![Javascript](https://img.shields.io/badge/JavaScript-ES6+-yellow?logo=javascript)
