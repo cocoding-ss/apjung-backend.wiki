@@ -16,6 +16,7 @@
 <p align="center">
   <a><img src="https://img.shields.io/badge/Gradle-6.6-02303A?style=flat-square&logo=gradle&logoColor=white"/></a>
   <a><img src="https://img.shields.io/badge/SpringBoot-2.3.3-3D931F?style=flat-square&logo=Spring&logoColor=white"/></a>
+  <br>
   <a><img src="https://img.shields.io/badge/Thymeleaf-3D931F?style=flat-square&logo=Spring&logoColor=white"/></a>
   <a><img src="https://img.shields.io/badge/Security-3D931F?style=flat-square&logo=Spring&logoColor=white"/></a>
   <a><img src="https://img.shields.io/badge/JPA-3D931F?style=flat-square&logo=Spring&logoColor=white"/></a>
@@ -23,8 +24,7 @@
   <a><img src="https://img.shields.io/badge/JUnit5-3D931F?style=flat-square&logo=Spring&logoColor=white"/></a>
   <a><img src="https://img.shields.io/badge/Jacoco-3D931F?style=flat-square&logo=Spring&logoColor=white"/></a>
   <a><img src="https://img.shields.io/badge/JIB-3D931F?style=flat-square&logo=Spring&logoColor=white"/></a>
-</p>
-<p align="center">
+  <br>
   <a><img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/></a>
   <a><img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=Redis&logoColor=white"/></a>
   <a><img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=Kubernetes&logoColor=white"/></a>
