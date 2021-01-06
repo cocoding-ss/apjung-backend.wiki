@@ -22,9 +22,14 @@
   <a><img src="https://img.shields.io/badge/RestDocs-3D931F?style=flat-square&logo=Spring&logoColor=white"/></a>
   <a><img src="https://img.shields.io/badge/JUnit5-3D931F?style=flat-square&logo=Spring&logoColor=white"/></a>
   <a><img src="https://img.shields.io/badge/Jacoco-3D931F?style=flat-square&logo=Spring&logoColor=white"/></a>
+  <a><img src="https://img.shields.io/badge/JIB-3D931F?style=flat-square&logo=Spring&logoColor=white"/></a>
 </p>
 <p align="center">
-  <a><img src="https://img.shields.io/badge/Gradle-6.6-02303A?style=flat-square&logo=gradle&logoColor=white"/></a>
-  <a><img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/></a>&nbsp 
-  <a><img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=Redis&logoColor=white"/></a>&nbsp 
+  <a><img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/></a>
+  <a><img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=Redis&logoColor=white"/></a>
+  <a><img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=Kubernetes&logoColor=white"/></a>
+  <a><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=Docker&logoColor=white"/></a>
+  <a><img src="https://img.shields.io/badge/S3-232F3E?style=flat-square&logo=amazon%20aws&logoColor=white"/></a>
+  <a><img src="https://img.shields.io/badge/SQS-232F3E?style=flat-square&logo=amazon%20aws&logoColor=white"/></a>
+  <a><img src="https://img.shields.io/badge/Lambda-232F3E?style=flat-square&logo=amazon%20aws&logoColor=white"/></a>
 </p>
