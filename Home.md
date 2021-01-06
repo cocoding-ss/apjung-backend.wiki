@@ -35,3 +35,34 @@
   <a><img src="https://img.shields.io/badge/SQS-232F3E?style=flat-square&logo=amazon%20aws&logoColor=white"/></a>
   <a><img src="https://img.shields.io/badge/Lambda-232F3E?style=flat-square&logo=amazon%20aws&logoColor=white"/></a>
 </p>
+
+<h3 align="center">🛠 함께하는 사람들 🛠</h2>
+<table align="center">
+  <colgroup>
+    <col width="140px">
+    <col width="140px">
+    <col width="140px">
+  </colgroup>
+  <tr>
+    <th align="center">labyu</th>
+    <th align="center">Young-wuk Jeon</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/labyu">
+        <img width="80" src="https://avatars3.githubusercontent.com/u/35277854?s=460&u=fef473a4c21c76723159549bade4da001c570b9c&v=4"/> <br>
+        GitHub
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/labyu">
+        <img width="80" src="https://avatars1.githubusercontent.com/u/20215884?s=460&u=78ffd65bb34f3e7914b45eff5867cc10b80fa285&v=4"/> <br>
+        GitHub
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">코드볶는집</td>
+    <td align="center">Kani</td>
+  </tr>
+</table>
