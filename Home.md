@@ -17,10 +17,11 @@
 <p align="center">
   <a><img src="https://img.shields.io/badge/Gradle-6.6-02303A?style=flat-square&logo=gradle&logoColor=white"/></a>
   <a><img src="https://img.shields.io/badge/SpringBoot-2.3.3-3D931F?style=flat-square&logo=Spring&logoColor=white"/></a>
-  <br>
   <a><img src="https://img.shields.io/badge/Thymeleaf-3D931F?style=flat-square&logo=Spring&logoColor=white"/></a>
   <a><img src="https://img.shields.io/badge/Security-3D931F?style=flat-square&logo=Spring&logoColor=white"/></a>
   <a><img src="https://img.shields.io/badge/JPA-3D931F?style=flat-square&logo=Spring&logoColor=white"/></a>
+  <br>
+  <a><img src="https://img.shields.io/badge/Flyway-3D931F?style=flat-square&logo=Spring&logoColor=white"/></a>
   <a><img src="https://img.shields.io/badge/RestDocs-3D931F?style=flat-square&logo=Spring&logoColor=white"/></a>
   <a><img src="https://img.shields.io/badge/JUnit5-3D931F?style=flat-square&logo=Spring&logoColor=white"/></a>
   <a><img src="https://img.shields.io/badge/Jacoco-3D931F?style=flat-square&logo=Spring&logoColor=white"/></a>
