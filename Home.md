@@ -4,7 +4,7 @@
 <h3 align="center">진행 상황</h2>
 <p align="center">
   <a href="https://github.com/cocoding-ss/apjung-backend/issues"><img src="https://img.shields.io/github/issues-raw/cocoding-ss/apjung-backend?style=flat-square&color=green" /></a>
-  <a https://github.com/cocoding-ss/apjung-backend/issues?q=is%3Aissue+is%3Aclosed"><img src="https://img.shields.io/github/issues-closed-raw/cocoding-ss/apjung-backend?style=flat-square&color=red" /></a>
+  <a href="https://github.com/cocoding-ss/apjung-backend/issues?q=is%3Aissue+is%3Aclosed"><img src="https://img.shields.io/github/issues-closed-raw/cocoding-ss/apjung-backend?style=flat-square&color=red" /></a>
   <a href="https://github.com/cocoding-ss/apjung-backend/pulls"><img src="https://img.shields.io/github/issues-pr-raw/cocoding-ss/apjung-backend?style=flat-square&color=green" /></a>
   <a href="https://github.com/cocoding-ss/apjung-backend/pulls?q=is%3Apr+is%3Aclosed"><img src="https://img.shields.io/github/issues-pr-closed-raw/cocoding-ss/apjung-backend?style=flat-square&color=red" /></a>
 </p>
