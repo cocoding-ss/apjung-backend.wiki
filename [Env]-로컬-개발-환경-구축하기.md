@@ -28,3 +28,9 @@ $ echo 'export AWS_ACCESS_KEY_ID=EXAMPLEID' >> ~/.bashrc # or ~/.bash_profile
 $ echo 'export AWS_SECRET_ACCESS_KEY=EXAMPLEKEY' >> ~/.bashrc # or ~/.bash_profile
 $ source ~/.bashrc # or ~/.bash_profile
 ```
+
+#### 5. 로컬에서 사용하는 포트는 다음과 같습니다
+| 이름 | 설명 | 포트 |
+|:---:|:---:|:---:|
+| SpringBoot | Application | 8080 |
+| MySQL | RDBMS | 3306 |
