@@ -13,7 +13,7 @@
 <br>
 <br>
 
-<h3 align="center">🛠 기술스택 🛠</h2>
+<h2 align="center">🛠 기술스택 🛠</h2>
 <p align="center">
   <a><img src="https://img.shields.io/badge/Gradle-6.6-02303A?style=flat-square&logo=gradle&logoColor=white"/></a>
   <a><img src="https://img.shields.io/badge/SpringBoot-2.3.3-3D931F?style=flat-square&logo=Spring&logoColor=white"/></a>
@@ -39,7 +39,7 @@
 <br>
 <br>
 
-<h3 align="center">🛠 함께하는 사람들 🛠</h2>
+<h2 align="center">🛠 함께하는 사람들 🛠</h2>
 <table align="center">
   <colgroup>
     <col width="140px">
